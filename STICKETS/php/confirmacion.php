@@ -45,7 +45,7 @@ if ($conexion->connect_error) {
 
         <div class="tk-ticket-number">
           <span class="tk-ticket-label">Número de ticket</span>
-          <span class="tk-ticket-value">#4827</span>
+          <span class="tk-ticket-value"><?php echo("#"); echo("$ultimo_id"); ?></span>
         </div>
 
         <p class="tk-confirm-text">
